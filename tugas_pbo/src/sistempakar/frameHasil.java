@@ -1,0 +1,1 @@
+package sistempakar; import javax.swing.*; public class frameHasil extends JFrame {}

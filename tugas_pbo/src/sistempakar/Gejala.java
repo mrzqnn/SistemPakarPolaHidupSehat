@@ -1,0 +1,1 @@
+package sistempakar; public class Gejala { private String kode,nama; }

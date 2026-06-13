@@ -1,0 +1,1 @@
+package sistempakar; public class Rule { private String kodeRule,kodeGejala; }
